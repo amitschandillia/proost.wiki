@@ -58,7 +58,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 14. Press <kbd>i</kbd> to enter *edit* mode.
 
-15. Paste contents of `configs/mime.types`.
+15. Paste contents of [mime.types](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mimetypes).
 
 16. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
@@ -69,7 +69,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 18. Press <kbd>i</kbd> to enter *edit* mode.
 
-19. Paste contents of `configs/proxy.conf`.
+19. Paste contents of [proxy.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxyconf).
 
 20. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
@@ -80,7 +80,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 22. Press <kbd>i</kbd> to enter *edit* mode.
 
-23. Paste contents of `configs/ssl-config.conf`.
+23. Paste contents of [ssl-config.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configconf).
 
 24. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
@@ -91,7 +91,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 26. Press <kbd>i</kbd> to enter *edit* mode.
 
-27. Paste contents of `configs/static-config.conf`.
+27. Paste contents of [static-config.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-configconf).
 
 28. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
