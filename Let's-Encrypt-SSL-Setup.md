@@ -17,7 +17,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 4. Press <kbd>i</kbd> to enter *edit* mode.
 
-5. Paste contents of `configs/letsencrypt.conf` (substitute appropriate values for domain names).
+5. Paste contents of [letsencrypt.conf](https://github.com/amitschandillia/proost/wiki/letsencrypt.conf) (substitute appropriate values for domain names).
 
 6. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *exit*.
 
