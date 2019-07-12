@@ -35,14 +35,14 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       $ sudo systemctl enable nginx
       ```
 
-8. Remove and add default file to *sites-available*.
+8. Remove and add *default* file to *sites-available*.
       ```diff
       $ sudo rm /etc/nginx/sites-available/default && sudo vi /etc/nginx/sites-available/default
       ```
 
 9. Press <kbd>i</kbd> to enter *edit* mode.
 
-10. Paste contents of `configs/nginx.conf` (substitute appropriate values for domain names).
+10. Paste contents of [nginx.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#nginxconf) (substitute appropriate values for domain names).
 
 11. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
