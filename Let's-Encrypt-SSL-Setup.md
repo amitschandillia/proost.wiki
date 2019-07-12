@@ -17,7 +17,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 4. Press <kbd>i</kbd> to enter *edit* mode.
 
-5. Paste contents of [letsencrypt.conf](https://github.com/amitschandillia/proost/wiki/letsencrypt.conf) (substitute appropriate values for domain names).
+5. Paste contents of [letsencrypt.conf](https://github.com/amitschandillia/proost/wiki/Let%27s-Encrypt-SSL-Setup/_edit#letsencryptconf) (substitute appropriate values for domain names).
 
 6. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *exit*.
 
@@ -74,3 +74,22 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       ```diff
       $ sudo systemctl start nginx
       ```
+
+## letsencrypt.conf
+
+```
+# domains to retrieve certificate
+domains = schandillia.com www.schandillia.com blog.schandillia.com dev.schandillia.com blog.dev.schandillia.com # e.g., schandillia.com
+
+# increase key size
+rsa-key-size = 4096
+
+# the CA endpoint server
+server = https://acme-v01.api.letsencrypt.org/directory
+
+# the email to receive renewal reminders, IIRC
+email = amdroid666@gmail.com # e.g., amdroid666@gmail.com
+
+# turn off the ncurses UI, we want this to be run as a cronjob
+text = True
+```
