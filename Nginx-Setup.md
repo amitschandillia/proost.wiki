@@ -96,7 +96,23 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 28. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
-29. Reload *Nginx*.
+29. Open *nginx.conf* for edit.
+      ```diff
+      $ sudo vi /etc/nginx/nginx.conf
+      ```
+
+30. Press <kbd>i</kbd> to enter *edit* mode.
+
+31. Find the `gzip` settings section, which looks like this:
+      ```diff
+      ##
+      # Gzip Settings
+      ##
+      ```
+   
+32. 
+
+33. Reload *Nginx*.
       ```diff
       $ sudo /etc/init.d/nginx reload
       ```
