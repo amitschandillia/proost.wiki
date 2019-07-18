@@ -1,4 +1,5 @@
 
+
 ## Table of Contents
 1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#installing-nginx)
 2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
@@ -13,6 +14,8 @@
 
 
 Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** server:
+
+### Install Certbot and Configure Let's Encrypt
 
 1. Install *Certbot*.
       ```diff
@@ -88,22 +91,3 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       ```diff
       $ sudo systemctl start nginx
       ```
-
-### letsencrypt.conf
-
-```
-# domains to retrieve certificate
-domains = schandillia.com www.schandillia.com blog.schandillia.com dev.schandillia.com blog.dev.schandillia.com # e.g., schandillia.com
-
-# increase key size
-rsa-key-size = 4096
-
-# the CA endpoint server
-server = https://acme-v01.api.letsencrypt.org/directory
-
-# the email to receive renewal reminders, IIRC
-email = amdroid666@gmail.com # e.g., amdroid666@gmail.com
-
-# turn off the ncurses UI, we want this to be run as a cronjob
-text = True
-```
