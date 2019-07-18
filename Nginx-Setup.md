@@ -1,6 +1,8 @@
 
 Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
+### Installing Nginx
+
 1. Remove existing *Nginx* installation, if any.
       ```diff
       $ sudo apt purge nginx nginx-common
@@ -36,6 +38,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       $ sudo systemctl enable nginx
       ```
 
+### Basic Configurations
+
 8. Remove and add *default* file to *sites-available*.
       ```diff
       $ sudo rm /etc/nginx/sites-available/default && sudo vi /etc/nginx/sites-available/default
@@ -52,6 +56,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       $ sudo mkdir /etc/nginx/sites-available/snippets
       ```
 
+### Defining Mime-Types
+
 13. Create a *mime.types* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/mime.types
@@ -62,6 +68,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 15. Paste contents of [mime.types](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mimetypes).
 
 16. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
+
+### Proxy Configurations
 
 17. Create a *proxy.conf* config snippet.
       ```diff
@@ -74,6 +82,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 20. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
+### SSL Configurations
+
 21. Create an *ssl-config.conf* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/ssl-config.conf
@@ -85,6 +95,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 24. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
+### Static Header Configurations
+
 25. Create a *static-config.conf* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/static-config.conf
@@ -95,6 +107,8 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 27. Paste contents of [static-config.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-configconf).
 
 28. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
+
+### Gzip Configurations
 
 29. Open *nginx.conf* for edit.
       ```diff
@@ -126,8 +140,10 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
         gzip_min_length 256;
         gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;
       ```
+
+33. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
    
-34. Reload *Nginx*.
+33. Reload *Nginx*.
       ```diff
       $ sudo /etc/init.d/nginx reload
       ```
