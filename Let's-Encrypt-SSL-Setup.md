@@ -1,12 +1,9 @@
-
-
-
 ## Table of Contents
 1. [Installing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#installing-certbot)
-2. [Let’s Encrypt Configuration](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
-3. [Executing Certbot](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
-4. [Auto-Renewal Test](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
-5. [Manual Renewal of SSL](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
+2. [Let’s Encrypt Configuration](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#lets-encrypt-configuration)
+3. [Executing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#executing-certbot)
+4. [Auto-Renewal Test](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#auto-renewal-test)
+5. [Manual Renewal of SSL](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#manual-renewal-of-ssl)
 
 ***
 
