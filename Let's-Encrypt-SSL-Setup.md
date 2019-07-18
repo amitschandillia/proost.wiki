@@ -1,5 +1,6 @@
 
 
+
 ## Table of Contents
 1. [Installing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#installing-certbot)
 2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
@@ -19,13 +20,15 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 1. Install *Certbot*.
       ```diff
-      $ wget https://dl.eff.org/certbot-auto
+      $ cd ~; wget https://dl.eff.org/certbot-auto
       ```
 
 2. Make it executable.
       ```diff
       $ chmod a+x ~/certbot-auto
       ```
+
+### Let's Encrypt Configuration
 
 3. Create a *Let's Encrypt* config file
       ```diff
@@ -37,6 +40,8 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 5. Paste contents of [letsencrypt.conf](https://raw.githubusercontent.com/amitschandillia/proost/master/.documentation/configs/letsencrypt.conf) (substitute appropriate values for domain names).
 
 6. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *exit*.
+
+### Executing Certbot
 
 7. Run *Cerbot*.
       ```diff
