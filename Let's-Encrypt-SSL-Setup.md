@@ -3,13 +3,10 @@
 
 ## Table of Contents
 1. [Installing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#installing-certbot)
-2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
-3. [Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
-4. [Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
-5. [SSL Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
-6. [Static Header Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-header-configurations)
-7. [Gzip Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#gzip-configurations)
-
+2. [Let’s Encrypt Configuration](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
+3. [Executing Certbot](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
+4. [Auto-Renewal Test](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
+5. [Manual Renewal of SSL](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
 
 ***
 
@@ -63,7 +60,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       $ sudo apt update && sudo apt upgrade -y
       ```
 
-### Test If Auto-Renewal Is Working
+### Auto-Renewal Test
 
 1. Stop *Nginx*.
       ```diff
@@ -80,7 +77,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       $ sudo systemctl start nginx
       ```
 
-### Manually Renew SSL
+### Manual Renewal of SSL
 
 1. Stop *Nginx*.
       ```diff
