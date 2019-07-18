@@ -1,4 +1,5 @@
 
+
 Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 ### Installing Nginx
@@ -143,10 +144,16 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 33. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
    
-33. Reload *Nginx*.
+34. Reload *Nginx*.
       ```diff
       $ sudo /etc/init.d/nginx reload
       ```
+
+35. Test gzip compression with `curl`.
+      ```diff
+      $ curl -H "Accept-Encoding: gzip" -I http://localhost/test.css
+      ```
+      If the output features `Content-Encoding: gzip`, the resource is being compressed.
 
 ## default.conf
 
