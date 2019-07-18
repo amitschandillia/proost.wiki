@@ -15,7 +15,7 @@
 
 Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** server:
 
-### Install Certbot
+### Installing Certbot
 
 1. Install *Certbot*.
       ```diff
