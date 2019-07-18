@@ -1,11 +1,11 @@
 ## Table of Contents
-1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup/_edit#installing-nginx)
-2. Basic Configurations
-3. Mime-Type Definitions
-4. Proxy Configurations
-5. SSL Configurations
-6. Static Header Configurations
-7. Gzip Configurations
+1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#installing-nginx)
+2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
+3. [Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
+4. [Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
+5. [SSL Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
+6. [Static Header Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-header-configurations)
+7. [Gzip Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#gzip-configurations)
 
 
 ***
