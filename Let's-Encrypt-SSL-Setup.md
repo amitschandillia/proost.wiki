@@ -1,7 +1,7 @@
 
 
 ## Table of Contents
-1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#installing-nginx)
+1. [Installing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#installing-certbot)
 2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
 3. [Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
 4. [Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
@@ -15,7 +15,7 @@
 
 Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** server:
 
-### Install Certbot and Configure Let's Encrypt
+### Install Certbot
 
 1. Install *Certbot*.
       ```diff
