@@ -1,5 +1,13 @@
+## Table of Contents
+1. Installing Nginx
+2. Basic Configurations
+3. Mime-Type Definitions
+4. Proxy Configurations
+5. SSL Configurations
+6. Static Header Configurations
+7. Gzip Configurations
 
-
+---
 
 Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
@@ -58,7 +66,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       $ sudo mkdir /etc/nginx/sites-available/snippets
       ```
 
-### Defining Mime-Types
+### Mime-Type Definitions
 
 13. Create a *mime.types* config snippet.
       ```diff
