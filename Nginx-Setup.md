@@ -1,5 +1,5 @@
 ## Table of Contents
-1. Installing Nginx
+1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup/_edit#installing-nginx)
 2. Basic Configurations
 3. Mime-Type Definitions
 4. Proxy Configurations
@@ -7,7 +7,9 @@
 6. Static Header Configurations
 7. Gzip Configurations
 
----
+
+***
+
 
 Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
