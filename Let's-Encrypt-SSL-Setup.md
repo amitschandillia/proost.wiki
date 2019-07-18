@@ -1,3 +1,17 @@
+
+## Table of Contents
+1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#installing-nginx)
+2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
+3. [Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#mime-type-definitions)
+4. [Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
+5. [SSL Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
+6. [Static Header Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-header-configurations)
+7. [Gzip Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#gzip-configurations)
+
+
+***
+
+
 Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** server:
 
 1. Install *Certbot*.
@@ -17,7 +31,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 4. Press <kbd>i</kbd> to enter *edit* mode.
 
-5. Paste contents of [letsencrypt.conf](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#letsencryptconf) (substitute appropriate values for domain names).
+5. Paste contents of [letsencrypt.conf](https://raw.githubusercontent.com/amitschandillia/proost/master/.documentation/configs/letsencrypt.conf) (substitute appropriate values for domain names).
 
 6. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *exit*.
 
@@ -41,7 +55,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       $ sudo apt update && sudo apt upgrade -y
       ```
 
-## Test If Auto-Renewal Is Working
+### Test If Auto-Renewal Is Working
 
 1. Stop *Nginx*.
       ```diff
@@ -58,7 +72,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       $ sudo systemctl start nginx
       ```
 
-## Manually Renew SSL
+### Manually Renew SSL
 
 1. Stop *Nginx*.
       ```diff
@@ -75,7 +89,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
       $ sudo systemctl start nginx
       ```
 
-## letsencrypt.conf
+### letsencrypt.conf
 
 ```
 # domains to retrieve certificate
