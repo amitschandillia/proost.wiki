@@ -1,7 +1,7 @@
 Welcome to the proost wiki!
 
-# Contents
+# Table of Contents
 
-1. [Nginx Setup](https://github.com/amitschandillia/proost/wiki/Nginx-Setup)
+1. [Let's Encrypt SSL Setup](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup)
 
-2. [Let's Encrypt SSL Setup](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup)
+2. [Nginx Setup](https://github.com/amitschandillia/proost/wiki/Nginx-Setup)
