@@ -110,9 +110,24 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       ##
       ```
    
-32. 
-
-33. Reload *Nginx*.
+32. Uncomment all `gzip` directives and add a couple so the final snippet looks like this:
+      ```diff
+      ##
+      # Gzip Settings
+      ##
+      gzip on;
+      gzip_disable "msie6";
+       
+       gzip_vary on;
+       gzip_proxied any;
+        gzip_comp_level 6;
+        gzip_buffers 16 8k;
+        gzip_http_version 1.1;
+        gzip_min_length 256;
+        gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;
+      ```
+   
+34. Reload *Nginx*.
       ```diff
       $ sudo /etc/init.d/nginx reload
       ```
