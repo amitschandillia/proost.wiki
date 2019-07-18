@@ -1,5 +1,6 @@
 
 
+
 Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 ### Installing Nginx
@@ -48,7 +49,7 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
 
 9. Press <kbd>i</kbd> to enter *edit* mode.
 
-10. Paste contents of [default.conf](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#defaultconf) (substitute appropriate values for domain names).
+10. Paste contents of [default.conf](https://github.com/amitschandillia/proost/raw/master/.documentation/configs/default.conf) (substitute appropriate values for domain names).
 
 11. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
