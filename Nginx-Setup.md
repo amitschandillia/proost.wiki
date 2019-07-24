@@ -1,3 +1,4 @@
+
 ## Table of Contents
 1. [Installing Nginx](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#installing-nginx)
 2. [Basic Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#basic-configurations)
@@ -57,13 +58,18 @@ Follow these steps to set up **Nginx** on an **Ubuntu 16+** server:
       $ sudo rm /etc/nginx/sites-available/default && sudo vi /etc/nginx/sites-available/default
       ```
 
-9. Press <kbd>i</kbd> to enter *edit* mode.
+9. Generate DH parameters with OpenSSL (this will take a long while to finish).
+	```diff
+      $ cd /etc/ssl/certs; sudo openssl dhparam -out dhparam.pem 4096
+      ``` 
 
-10. Paste contents of [default.conf](https://github.com/amitschandillia/proost/raw/master/.documentation/configs/default.conf) (substitute appropriate values for domain names).
+11. Press <kbd>i</kbd> to enter *edit* mode.
 
-11. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
+12. Paste contents of [default.conf](https://github.com/amitschandillia/proost/raw/master/.documentation/configs/default.conf) (substitute appropriate values for domain names).
 
-12. Create `snippets` folder.
+13. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
+
+14. Create `snippets` folder.
       ```diff
       $ sudo mkdir /etc/nginx/sites-available/snippets
       ```
