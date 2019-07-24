@@ -40,7 +40,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 7. Run *Cerbot*.
       ```diff
-      $ ~/certbot-auto
+      $ ~/certbot-auto -y
       ```
 
 8. Kill any running server on *port 80*.
