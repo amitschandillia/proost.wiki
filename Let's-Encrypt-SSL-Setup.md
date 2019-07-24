@@ -1,3 +1,4 @@
+
 ## Table of Contents
 1. [Installing Certbot](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#installing-certbot)
 2. [Let’s Encrypt Configuration](https://github.com/amitschandillia/proost/wiki/Let's-Encrypt-SSL-Setup#lets-encrypt-configuration)
@@ -26,7 +27,7 @@ Follow these steps to set up a free **Let's Encrypt** SSL on an **Ubuntu 16+** s
 
 3. Create a *Let's Encrypt* config file
       ```diff
-      $  sudo vi /etc/letsencrypt/configs/example.com.conf
+      $  sudo mkdir -p /etc/letsencrypt/configs; sudo vi /etc/letsencrypt/configs/example.com.conf
       ```
 
 4. Press <kbd>i</kbd> to enter *edit* mode.
