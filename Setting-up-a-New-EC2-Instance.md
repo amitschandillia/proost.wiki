@@ -18,11 +18,13 @@
  1. Follow instructions at [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html)
 
 2. Add the following inbound rules to Security Group:
-	| Type | Protocol | Port Range | Source   |
-|------|----------|------------|----------|
-| SSH  | TCP      | 22         | Anywhere |
-| HTTP | TCP      | 80         | Anywhere |
-|      |          |            |          |
-|      |          |            |          |
-|      |          |            |          |
-|      |          |            |          |
+
+|Type|Protocol|Port Range|Source|
+|---|---|---|---|
+|SSH|TCP|22|Anywhere|
+|HTTP|TCP|80|Anywhere|
+|HTTPS|TCP|443|Anywhere|
+|Custom TCP Rule|TCP|3000|Anywhere|
+|Custom TCP Rule|TCP|9000|Anywhere|
+|Custom TCP Rule|TCP|3001|Anywhere|
+|Custom TCP Rule|TCP|9001|Anywhere|
