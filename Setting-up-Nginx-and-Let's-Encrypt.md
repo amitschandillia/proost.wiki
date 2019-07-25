@@ -90,7 +90,7 @@
 
 ### Generate dhparam File
 
-1. Generate *Diffie-Hellman key-exchange* parameters with OpenSSL. This will take a long while to finish (around 27 minutes on a *t2.micro* EC2 instance).
+1. Generate *Diffie-Hellman key-exchange* parameters with OpenSSL. This will take a long while to finish (about 8 minutes on a *t2.micro* EC2 instance).
 	```diff
       $ cd /etc/ssl/certs; sudo openssl dhparam -out dhparam.pem 4096
       ``` 
