@@ -1,14 +1,16 @@
-
 ## Table of Contents
-1. [Install and Test Basic Nginx](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#install-and-test-basic-nginx)
-2. [Set up Let's Encrypt](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-lets-encrypt)
-3. [Set up Nginx with Additional Configs](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-nginx-with-additional-configs)
+ 1. [Install and Test Basic Nginx](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#install-and-test-basic-nginx)
+ 2. [Set up Let's Encrypt](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-lets-encrypt)
+ 3. [Set up Nginx with Additional Configs](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-nginx-with-additional-configs)
 	1. [Generate dhparam File](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#generate-dhparam-file)
-	2. [Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#mime-type-definitions)
-4. [Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#proxy-configurations)
-5. [SSL Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#ssl-configurations)
-6. [Static Header Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#static-header-configurations)
-7. [Gzip Configurations](https://github.com/amitschandillia/proost/wiki/Nginx-Setup#gzip-configurations)
+	2. [Add Mime-Type Definitions](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#add-mime-type-definitions)
+	3. [Add Proxy Configurations](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#add-proxy-configurations)
+	4. [Add SSL Configurations](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#add-ssl-configurations)
+	5. [Add Static Header Configurations](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#add-static-header-configurations)
+	6. [Edit Gzip Configurations](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#edit-gzip-configurations)
+ 4. [Additional Actions for Let's Encrypt](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#additional-actions-for-lets-encrypt)
+		 1. [Test Auto-Renewal](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#test-auto-renewal)
+		 2. [Renew SSL Manually](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#renew-ssl-manually)
 ***
 ## Install and Test Basic Nginx
 
