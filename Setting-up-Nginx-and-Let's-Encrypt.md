@@ -108,7 +108,7 @@
       $ sudo mkdir /etc/nginx/sites-available/snippets
       ```
 
-### Mime-Type Definitions
+### Add Mime-Type Definitions
 
 13. Create a *mime.types* config snippet.
       ```diff
@@ -121,7 +121,7 @@
 
 16. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
-### Proxy Configurations
+### Add Proxy Configurations
 
 17. Create a *proxy.conf* config snippet.
       ```diff
@@ -134,7 +134,7 @@
 
 20. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
-### SSL Configurations
+### Add SSL Configurations
 
 21. Create an *ssl-config.conf* config snippet.
       ```diff
@@ -147,7 +147,7 @@
 
 24. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
-### Static Header Configurations
+### Add Static Header Configurations
 
 25. Create a *static-config.conf* config snippet.
       ```diff
@@ -160,7 +160,7 @@
 
 28. Press <kbd>Esc</kbd> and <kbd>:</kbd><kbd>w</kbd><kbd>q</kbd> to *save* and *quit*.
 
-### Gzip Configurations
+### Edit Gzip Configurations
 
 29. Open *nginx.conf* for edit.
       ```diff
@@ -215,7 +215,7 @@
 
 ## Additional Actions for Let's Encrypt
 
-### Auto-Renewal Test
+### Test Auto-Renewal
 
 1. Update *Ubuntu*.
       ```diff
@@ -237,7 +237,7 @@
       $ sudo systemctl start nginx
       ```
 
-### Manual Renewal of SSL
+### Renew SSL Manually
 
 1. Stop *Nginx*.
       ```diff
