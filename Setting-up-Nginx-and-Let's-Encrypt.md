@@ -1,3 +1,4 @@
+
 ## Table of Contents
  1. [Install and Test Basic Nginx](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#install-and-test-basic-nginx)
  2. [Set up Let's Encrypt](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-lets-encrypt)
@@ -112,7 +113,7 @@
 
 ### Add Mime-Type Definitions
 
-13. Create a *mime.types* config snippet.
+1. Create a *mime.types* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/mime.types
       ```
@@ -125,7 +126,7 @@
 
 ### Add Proxy Configurations
 
-17. Create a *proxy.conf* config snippet.
+1. Create a *proxy.conf* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/proxy.conf
       ```
@@ -138,7 +139,7 @@
 
 ### Add SSL Configurations
 
-21. Create an *ssl-config.conf* config snippet.
+1. Create an *ssl-config.conf* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/ssl-config.conf
       ```
@@ -151,7 +152,7 @@
 
 ### Add Static Header Configurations
 
-25. Create a *static-config.conf* config snippet.
+1. Create a *static-config.conf* config snippet.
       ```diff
       $ sudo vi /etc/nginx/sites-available/snippets/static-config.conf
       ```
@@ -164,7 +165,7 @@
 
 ### Edit Gzip Configurations
 
-29. Open *nginx.conf* for edit.
+1. Open *nginx.conf* for edit.
       ```diff
       $ sudo vi /etc/nginx/nginx.conf
       ```
