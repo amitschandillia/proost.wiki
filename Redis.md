@@ -1,0 +1,1 @@
+https://medium.com/@kalyc0/quick-elasticache-setup-for-redis-4e98722dde9
