@@ -5,7 +5,9 @@
  3. [Set up Nginx with Additional Configs](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-nginx-with-additional-configs)
 	1. [Generate dhparam File](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#generate-dhparam-file)
 ***
-## Set up a New CloudFront Distribution
+## Set up a New Distribution
+
+Make sure you login as a **root user** (i.e., using the credentials used to originally sign up with AWS) and not any other user created through the IAM console. The SSL selection feature won't work for a non-root user.
 
 ### Create the New Distribution
 
@@ -51,3 +53,19 @@
  2. Follow online instructions. You'll need an email address never used with AWS before.
 
 17. Enter a valid phone number when asked. An automated call will verify this number before account activation. This step may throw an error at times in which case, contact AWS support for manual verification as instructed.
+
+## Delete an Existing Distribution
+
+Make sure the distribution to be deleted is *deployed* and not *in progress*.
+
+ 1. Visit AWS CloudFront homepage at [https://console.aws.amazon.com/cloudfront/home](https://console.aws.amazon.com/cloudfront/home) and login as root user (DO NOT login as any other user).
+
+2. Locate and select the distribution to be deleted.
+
+3. Click the **Disable** button.
+
+4. Wait for **Status** column to show **Deploy** against the selected distribution, in case it's **In Progress**.
+
+5. Once deployed, click the **Delete** button while the distribution is still selected.
+
+6. Click the **Close** button on the alert popup.
