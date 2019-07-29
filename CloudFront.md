@@ -1,9 +1,11 @@
 
+
 ## Table of Contents
- 1. [Install and Test Basic Nginx](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#install-and-test-basic-nginx)
- 2. [Set up Let's Encrypt](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-lets-encrypt)
- 3. [Set up Nginx with Additional Configs](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let's-Encrypt#set-up-nginx-with-additional-configs)
-	1. [Generate dhparam File](https://github.com/amitschandillia/proost/wiki/Setting-up-Nginx-and-Let%27s-Encrypt#generate-dhparam-file)
+ 1. [Set up a New Distribution](https://github.com/amitschandillia/proost/wiki/CloudFront#set-up-a-new-distribution)
+	1. [Create the New Distribution](https://github.com/amitschandillia/proost/wiki/CloudFront#create-the-new-distribution)
+	2. [Update DNS Records](https://github.com/amitschandillia/proost/wiki/CloudFront#update-dns-records) 
+2. [Delete an Existing Distribution](https://github.com/amitschandillia/proost/wiki/CloudFront#delete-an-existing-distribution)
+
 ***
 ## Set up a New Distribution
 
